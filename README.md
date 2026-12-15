@@ -83,8 +83,11 @@ cleanalyze/
 └── requirements.txt
 ```
 
+## UML Class Diagram
+![UML Class Diagram](uml_diagram.png)
+
 ## Project status
-This is an educational project version (0.1.0). Test the package locally before publishing. PyPI publication requires a project account, package-name availability check, and a successful TestPyPI upload first.
+This is an educational project version (0.1.1). Test the package locally before publishing. PyPI publication requires a project account, package-name availability check, and a successful TestPyPI upload first.
 
 ## Contributors
 - **John Vince J. Ambrosio**
@@ -93,4 +96,4 @@ This is an educational project version (0.1.0). Test the package locally before 
 - **Kent Isaac B. Quilicot**
 
 ## License
-MIT License. See the LICENSE file.
+This project is licensed under the MIT License. See the [LICENSE] file for details.
