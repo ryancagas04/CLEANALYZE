@@ -91,3 +91,6 @@ This is an educational project version (0.1.0). Test the package locally before 
 - **James Ryan Cagas**
 - **Reyben W. Ortega**
 - **Kent Isaac B. Quilicot**
+
+## License
+MIT License. See the LICENSE file.
